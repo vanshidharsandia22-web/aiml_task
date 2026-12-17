@@ -1,0 +1,7 @@
+<CodeBlock language="text" editable>
+fastapi
+uvicorn
+pandas
+scikit-learn
+joblib
+</CodeBlock>
